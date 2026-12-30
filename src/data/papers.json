@@ -1,6 +1,159 @@
 [
     {
-        "title": "In-Situ High-Resolution Cryo-EM Reconstructions from CEMOVIS",
+        "title": "High-resolution cryo-EM of ribosomes in mammalian neurons",
+        "authors": [
+            "Diggs S",
+            "Elferich J",
+            "Zhou Y",
+            "Lee S",
+            "Zottig X",
+            "Seraj Z",
+            "Halim D",
+            "Gao FB",
+            "Grigorieff N",
+            "Korostelev AA"
+        ],
+        "biorxiv": "10.64898/2026.11.25.769232",
+        "fulljournal": "bioRxiv",
+        "pmid": "43134233",
+        "date": "2026 Nov 27",
+        "image": "/ribosomes2026.jpg"
+    },
+    {
+        "title": "Mapping AMPA and NMDA receptors at mouse brain hippocampal synapses by cryo-ET",
+        "authors": [
+            "Spangler CJ",
+            "Matsui A",
+            "Kim H",
+            "Shiltseva EV",
+            "Dhandapani G",
+            "Weingarten D",
+            "Arnold R",
+            "Sugiyama Y",
+            "Jackman S",
+            "Elferich J",
+            "Gouaux E"
+        ],
+        "biorxiv": "10.64898/2026.11.02.763697",
+        "fulljournal": "bioRxiv",
+        "pmid": "42990539",
+        "date": "2026 Nov 3",
+        "image": "/ampa_nmda2026.jpg"
+    },
+    {
+        "title": "Programmable gold nanoparticle conjugates enable precise AMPA receptor localization at brain synapses by cryo-ET",
+        "authors": [
+            "Spangler CJ",
+            "Dhandapani G",
+            "Matsui A",
+            "Shiltseva EV",
+            "Nix J",
+            "Pruneda JN",
+            "Elferich J",
+            "Gouaux E"
+        ],
+        "biorxiv": "10.64898/2026.09.18.752772",
+        "fulljournal": "bioRxiv",
+        "pmid": "42892767",
+        "date": "2026 Sep 22",
+        "image": "/gold_conjugates2026.jpg"
+    },
+    {
+        "title": "Unbend, correction of local beam-induced sample motion in cryo-EM images using a 3D spline model",
+        "authors": [
+            "Kong L",
+            "Zottig X",
+            "Elferich J",
+            "Grigorieff N"
+        ],
+        "journal": "Elife",
+        "fulljournal": "eLife",
+        "pmid": "42059788",
+        "biorxiv": "10.1101/2025.09.05.674398",
+        "date": "2026 Apr 30",
+        "image": "/unbend.jpg"
+    },
+    {
+        "title": "The protocadherin-15-LHFPL5 tip link complex is a heterotetrameric assembly in hair cell stereocilia",
+        "authors": [
+            "Clark S",
+            "Mitra J",
+            "Elferich J",
+            "Goehring A",
+            "Ge J",
+            "Ha T",
+            "Gouaux E"
+        ],
+        "journal": "Biophys J",
+        "fulljournal": "Biophysical Journal",
+        "pmid": "41668373",
+        "biorxiv": "10.1101/2023.12.11.571162",
+        "date": "2026 Mar 17",
+        "image": "/simpull.png"
+    },
+    {
+        "title": "Decreased cytoplasmic crowding via inhibition of ribosome biogenesis can trigger Candida albicans filamentous growth",
+        "authors": [
+            "Serrano A",
+            "Puerner C",
+            "Chevalier L",
+            "Plumb E",
+            "Elferich J",
+            "Diggs S",
+            "Sinn LR",
+            "Grigorieff N",
+            "Ralser M",
+            "Delarue M",
+            "Bassilana M",
+            "Arkowitz RA"
+        ],
+        "journal": "Nat Microbiol",
+        "fulljournal": "Nature Microbiology",
+        "pmid": "41372638",
+        "biorxiv": "10.1101/2024.11.16.623909",
+        "date": "2026 Jan",
+        "image": "/candida.png"
+    },
+    {
+        "title": "Tolerance to the antifungal drug fluconazole is mediated by tuning cytoplasmic fluidity",
+        "authors": [
+            "Plumb E",
+            "Serrano A",
+            "Chevalier L",
+            "Elferich J",
+            "Sinn LR",
+            "Grigorieff N",
+            "Ralser M",
+            "Berman J",
+            "Bassilana M",
+            "Arkowitz RA"
+        ],
+        "biorxiv": "10.64898/2025.12.03.691994",
+        "fulljournal": "bioRxiv",
+        "date": "2025 Dec 3",
+        "image": "/fluconazole2025.jpg"
+    },
+    {
+        "title": "Dimeric gold nanoparticles enable multiplexed labeling in cryoelectron tomography",
+        "authors": [
+            "Kim H",
+            "Spangler CJ",
+            "Matsui A",
+            "Elferich J",
+            "Kim J",
+            "Roseborough A",
+            "Nyman M",
+            "Lahtinen TM",
+            "Gouaux E"
+        ],
+        "journal": "Proc Natl Acad Sci U S A",
+        "fulljournal": "Proceedings of the National Academy of Sciences of the United States of America",
+        "pmid": "41284882",
+        "date": "2025 Dec 2",
+        "image": "/gold_dimers2025.jpg"
+    },
+    {
+        "title": "In situ high-resolution cryo-EM reconstructions from CEMOVIS",
         "authors": [
             "Elferich J",
             "Kaminek M",
@@ -10,30 +163,29 @@
             "Zuber B",
             "Grigorieff N"
         ],
+        "journal": "IUCrJ",
+        "fulljournal": "IUCrJ",
+        "pmid": "40553549",
         "biorxiv": "10.1101/2025.03.29.646093",
-        "fulljournal": "bioRxiv",
-        "date": "2025 Mar 31",
+        "date": "2025 Jul 1",
         "image": "/2dtm01.png"
     },
     {
-        "title": "Dynamic cytoplasmic fluidity during morphogenesis in a human fungal pathogen",
+        "title": "CTFFIND5 provides improved insight into quality, tilt, and thickness of TEM samples",
         "authors": [
-            "Serrano A",
-            "Puerner C",
-            "Plumb E",
-            "Chevalier L",
             "Elferich J",
-            "Sinn LR",
-            "Grigorieff N",
-            "Ralser M",
-            "Delarue M",
-            "Bassilana M",
-            "Arkowitz RA"
+            "Kong L",
+            "Zottig X",
+            "Grigorieff N"
         ],
-        "biorxiv": "10.1101/2024.11.16.623909 ",
-        "fulljournal": "bioRxiv",
-        "date": "2024 Nov 17",
-        "image": "/candida.png"
+        "journal": "Elife",
+        "fulljournal": "eLife",
+        "pmid": "39704651",
+        "biorxiv": "10.1101/2024.02.26.582023",
+        "date": "2024 Dec 20",
+        "image": "/ctffind5.png",
+        "code_url": "https://github.com/GrigorieffLab/ctffind5_manuscript",
+        "code_url2": "https://github.com/timothygrant80/cisTEM/tree/ctffind5"
     },
     {
         "title": "Cryo-electron tomographic investigation of native hippocampal glutamatergic synapses",
@@ -46,7 +198,7 @@
             "Zhao X",
             "Qin M",
             "Zhong H",
-            "Yu ",
+            "Yu Z",
             "Gouaux E"
         ],
         "journal": "Elife",
@@ -55,38 +207,6 @@
         "biorxiv": "10.1101/2024.04.01.587595",
         "date": "2024 Nov 4",
         "image": "/syn.png"
-    },
-    {
-        "title": "CTFFIND5 provides improved insight into quality, tilt and thickness of TEM samples",
-        "authors": [
-            "Elferich J",
-            "Kong L",
-            "Zottig X",
-            "Grigorieff N"
-        ],
-        "biorxiv": "10.1101/2024.02.26.582023",
-        "fulljournal": "bioRxiv",
-        "date": "2024 Feb 28",
-        "image": "/ctffind5.png",
-        "code_url": "https://github.com/GrigorieffLab/ctffind5_manuscript",
-        "code_url2": "https://github.com/timothygrant80/cisTEM/tree/ctffind5"
-    },
-    {
-        "title": "Single molecule studies of the native hair cell mechanosensory transduction complex",
-        "authors": [
-            "Clark S",
-            "Mitra J",
-            "Elferich J",
-            "Goehring A",
-            "Ge J",
-            "Ha T",
-            "Gouaux E"
-        ],
-        "biorxiv": "10.1101/2023.12.11.571162",
-        "fulljournal": "bioRxiv",
-        "date": "2023 Dec 12",
-        "image": "/simpull.png"
-
     },
     {
         "title": "Defocus Corrected Large Area Cryo-EM (DeCo-LACE) for Label-Free Detection of Molecules across Entire Cell Sections",
